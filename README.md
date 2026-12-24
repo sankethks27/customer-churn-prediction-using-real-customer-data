@@ -1,4 +1,11 @@
 # Project 09 — Customer Churn Prediction
+
+## Project Results
+
+### Customer Churn Prediction Dashboard
+
+![Customer Churn Prediction](screenshots/dashboard.png)
+
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
 A reproducible classification project on real UCI telecom records: grouped train/test and cross-validation splits, class imbalance, feature engineering, logistic/tree/KNN/ensemble models, threshold selection, held-out evaluation, score diagnostics and reusable scoring.
