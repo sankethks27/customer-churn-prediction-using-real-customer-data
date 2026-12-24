@@ -1,0 +1,6 @@
+model,kind,fold,training_rows,validation_rows,validation_churn,average_precision,roc_auc,brier_score,log_loss
+Selected algorithm + status,rf,0,2012,509,81,0.949735803,0.987957194,0.030704948,0.110300601
+Selected algorithm + status,rf,1,2020,501,77,0.921027180,0.978987993,0.037048617,0.126606589
+Selected algorithm + status,rf,2,2016,505,80,0.884997634,0.969911765,0.045370613,0.154346221
+Selected algorithm + status,rf,3,2018,503,81,0.904289344,0.979316599,0.041874699,0.137540079
+Selected algorithm + status,rf,4,2018,503,78,0.875008664,0.981990950,0.037944890,0.137027917

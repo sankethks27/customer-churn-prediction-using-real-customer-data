@@ -1,0 +1,3 @@
+split,rows,non_churn,churn,churn_rate,unique_profiles
+development,2521,2124,397,0.15747719159063864,2228
+test,629,531,98,0.15580286168521462,557

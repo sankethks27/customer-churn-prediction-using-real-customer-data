@@ -1,0 +1,20 @@
+{
+  "same_algorithm": "Random forest leaf=1",
+  "with_status_cv_mean_ap": 0.9070117249565227,
+  "without_status_cv_mean_ap": 0.8861447306625274,
+  "with_status_test": {
+    "average_precision": 0.9315778890174413,
+    "roc_auc": 0.9862600407394596,
+    "brier_score": 0.036070125587764554,
+    "log_loss": 0.11661764414485762
+  },
+  "without_status_test_active_only": {
+    "average_precision": 0.777006330025161,
+    "roc_auc": 0.9867582417582417,
+    "brier_score": 0.017551451124675255,
+    "log_loss": 0.061242827542638614
+  },
+  "active_only_rows": 475,
+  "active_only_churners": 20,
+  "interpretation": "Publisher says status is first-nine-month feature; nevertheless it denotes already inactive customers and can proxy existing disengagement. Same algorithm with status evaluated for sensitivity only, not chosen/deployed. Primary still predicts all records; active-only metrics are a subgroup diagnostic, not a new model."
+}

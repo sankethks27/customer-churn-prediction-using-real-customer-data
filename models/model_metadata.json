@@ -1,0 +1,35 @@
+{
+  "model": "Random forest leaf=1",
+  "model_sha256": "129313865b312124fdcfe0080304fc5de40afe113af83c738bfe32bd6cb667e7",
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.3.5",
+  "raw_input_columns": [
+    "call_failures",
+    "complains",
+    "subscription_length",
+    "charge_amount",
+    "seconds_of_use",
+    "frequency_of_use",
+    "frequency_of_sms",
+    "distinct_called_numbers",
+    "tariff_plan"
+  ],
+  "engineered_features": [
+    "call_failures",
+    "complains",
+    "subscription_length",
+    "charge_amount",
+    "seconds_of_use",
+    "frequency_of_use",
+    "frequency_of_sms",
+    "distinct_called_numbers",
+    "tariff_plan",
+    "average_seconds_per_call",
+    "no_calls"
+  ],
+  "threshold": 0.17,
+  "positive_class": 1,
+  "score_interpretation": "Raw model predict_proba score, not guarantee or calibrated personal probability. The binary flag applies development OOF threshold.",
+  "scope": "Nine-month aggregates; historical Iranian telecom cohort with a three-month planning gap. Not current generalizable risk or approved automated decision tool.",
+  "warning": "Joblib is executable Python serialization. Only load trusted artifacts in the matching environment. Digest detects corruption, not authenticity by itself."
+}

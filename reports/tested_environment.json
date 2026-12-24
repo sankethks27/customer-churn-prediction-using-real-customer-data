@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "jupyterlab": null,
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.18.0",
+    "IPython": "9.19.1"
+  },
+  "notes": "Notebook executed via in-process IPython; external kernel sockets unavailable in builder. Windows JupyterLab not tested. Null means not installed in builder; included in requirements for user."
+}

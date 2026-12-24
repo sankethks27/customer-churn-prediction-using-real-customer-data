@@ -1,0 +1,97 @@
+{
+  "selected_model": "Random forest leaf=1",
+  "kind": "rf",
+  "parameters": {
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "selection_rule": "Maximum mean 5-fold grouped validation average precision; no test selection.",
+  "mean_cv_average_precision": 0.8861447306625274,
+  "oof_average_precision": 0.8887560217615829,
+  "selected_threshold": 0.17,
+  "threshold_rule": "Maximize development pooled OOF F2 among 0.05\u20130.95 by 0.01 with precision >= 0.50 and at least one flag; tie-break recall, precision, higher threshold. If none eligible, maximize F2 without constraint.",
+  "oof_precision_constraint_met": true,
+  "oof_selected_decision": {
+    "threshold": 0.17,
+    "accuracy": 0.9047996826656088,
+    "balanced_accuracy": 0.919949883068399,
+    "precision": 0.6328257191201354,
+    "recall": 0.9420654911838791,
+    "f1": 0.757085020242915,
+    "f2": 0.8581918311151905,
+    "specificity": 0.897834274952919,
+    "tn": 1907,
+    "fp": 217,
+    "fn": 23,
+    "tp": 374,
+    "flagged": 591,
+    "flagged_share": 0.23443078143593812
+  },
+  "development_rows": 2521,
+  "test_rows": 629,
+  "test_churners": 98,
+  "test_prevalence": 0.15580286168521462,
+  "test_score_metrics": {
+    "average_precision": 0.9067785342183989,
+    "roc_auc": 0.9815423344479035,
+    "brier_score": 0.042221283178052495,
+    "log_loss": 0.13332552116781216
+  },
+  "baseline_test_score_metrics": {
+    "average_precision": 0.15580286168521462,
+    "roc_auc": 0.5,
+    "brier_score": 0.1315311333565447,
+    "log_loss": 0.43265465605679726
+  },
+  "test_decisions": {
+    "selected_tuned": {
+      "threshold": 0.17,
+      "accuracy": 0.931637519872814,
+      "balanced_accuracy": 0.9345478304316077,
+      "precision": 0.7131782945736435,
+      "recall": 0.9387755102040817,
+      "f1": 0.8105726872246696,
+      "f2": 0.8829174664107485,
+      "specificity": 0.9303201506591338,
+      "tn": 494,
+      "fp": 37,
+      "fn": 6,
+      "tp": 92,
+      "flagged": 129,
+      "flagged_share": 0.20508744038155802
+    },
+    "selected_default_0_5": {
+      "threshold": 0.5,
+      "accuracy": 0.9300476947535771,
+      "balanced_accuracy": 0.83791652254122,
+      "precision": 0.8214285714285714,
+      "recall": 0.7040816326530612,
+      "f1": 0.7582417582417582,
+      "f2": 0.7247899159663865,
+      "specificity": 0.9717514124293786,
+      "tn": 516,
+      "fp": 15,
+      "fn": 29,
+      "tp": 69,
+      "flagged": 84,
+      "flagged_share": 0.13354531001589826
+    },
+    "majority_baseline": {
+      "threshold": 0.5,
+      "accuracy": 0.8441971383147854,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "f2": 0.0,
+      "specificity": 1.0,
+      "tn": 531,
+      "fp": 0,
+      "fn": 98,
+      "tp": 0,
+      "flagged": 0,
+      "flagged_share": 0.0
+    }
+  },
+  "scope": "Historical telecom data, randomized group holdout in one cohort, not time-series or future deployment evaluation. Raw predict_proba scores are not calibrated individual probabilities. Threshold is an illustrative choice, not validated intervention economics."
+}
