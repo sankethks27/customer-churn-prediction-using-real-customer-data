@@ -4,7 +4,7 @@
 
 ### Customer Churn Prediction Dashboard
 
-![Customer Churn Prediction](screenshots/dashboard.png)
+![Customer Churn Prediction](reports/customer_churn_prediction_overview.png)
 
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
