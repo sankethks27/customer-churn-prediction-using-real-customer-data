@@ -117,3 +117,7 @@ There are no unique customer IDs/dates in the actual CSV. Keep all exact repeats
     └── tests/test_project.py
 
 Read the accompanying methodology and findings. Retain dataset credit and license. Use for educational learning and follow consent/ethical guidance before any actual outreach.
+
+## Live Application
+
+[Launch Customer Churn Prediction App](https://sanketh-customer-churn-prediction-using-real-customer-data.streamlit.app/)
