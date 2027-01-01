@@ -6,6 +6,10 @@
 
 ![Customer Churn Prediction](reports/customer_churn_prediction_overview.png)
 
+## Live Application
+
+[Launch Customer Churn Prediction App](https://sanketh-customer-churn-prediction-using-real-customer-data.streamlit.app/)
+
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
 A reproducible classification project on real UCI telecom records: grouped train/test and cross-validation splits, class imbalance, feature engineering, logistic/tree/KNN/ensemble models, threshold selection, held-out evaluation, score diagnostics and reusable scoring.
@@ -117,7 +121,3 @@ There are no unique customer IDs/dates in the actual CSV. Keep all exact repeats
     └── tests/test_project.py
 
 Read the accompanying methodology and findings. Retain dataset credit and license. Use for educational learning and follow consent/ethical guidance before any actual outreach.
-
-## Live Application
-
-[Launch Customer Churn Prediction App](https://sanketh-customer-churn-prediction-using-real-customer-data.streamlit.app/)
